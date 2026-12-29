@@ -1,0 +1,27 @@
+name: Publish Altpfad to the MCP Registry
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    if: github.repository == 'ArshyaAI/redirect-map' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Verify publisher and manifest
+        run: |
+          curl -fsSL --proto '=https' --proto-redir '=https' https://github.com/modelcontextprotocol/registry/releases/download/v1.8.53/mcp-publisher_linux_amd64.tar.gz -o publisher.tar.gz
+          echo 'b9517fc6841361743e14153002a62c0ffc1ec69e51579427cfcd7715bfa7edfa  publisher.tar.gz' | sha256sum -c -
+          tar xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher validate
+      - name: Publish with GitHub OIDC
+        run: |
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

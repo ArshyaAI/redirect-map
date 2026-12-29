@@ -70,3 +70,5 @@ These are test cases, not customer results. The first two used full crawler-styl
 ## When titles are not enough
 
 [Altpfad](https://altpfad-production.up.railway.app/?ref=github) compares page content and flags missing pages. Preview ten matches free. The full plan costs CHF 79 once per relaunch.
+
+For a remote comparison, connect an MCP client to `https://altpfad-production.up.railway.app/mcp` using Streamable HTTP. Unlike the local CLI, `start_comparison` sends the two public sites to Context.dev. Use it only with permission to process both sites. `get_comparison` returns the preview and a private browser link. Keep that link private. Only the browser can unlock the full plan.
