@@ -1,0 +1,7 @@
+*.csv
+!fixtures/old.csv
+!fixtures/new.csv
+redirects/
+apache.txt
+nginx.conf
+check-*/

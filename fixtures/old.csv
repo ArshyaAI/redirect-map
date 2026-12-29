@@ -1,0 +1,26 @@
+Address,Status Code,Title 1
+https://studio.example/visit/fees.html,200,"Tickets, passes and workshops"
+https://studio.example/courses/ink,200,"Screen printing: ""Ink and paper"""
+https://studio.example/find-us/,200,Directions to the glass studio
+https://studio.example/events/summer,200,Summer open workshop
+https://studio.example/gift-cards,200,Gift cards for workshops
+https://studio.example/en/shop,200,Shop
+https://studio.example/press,200,Press kit
+https://studio.example/news,200,Studio news
+https://studio.example/about,200,About the studio
+https://studio.example/shop/item-51,200,Student apron
+https://studio.example/workshop?group=1,200,Sunday morning workshop
+https://studio.example/calendar,200,Events calendar
+https://studio.example/member,200,Member benefits
+https://studio.example/member?year=2025,200,Member benefits archive
+https://studio.example/plan,200,Plan your visit
+https://studio.example/door,200,Secondary entrance
+https://studio.example/colors,200,Colour swatches
+https://studio.example/flyer,200,
+https://studio.example/prints/blue,200,Blue screen print
+https://studio.example/prints/blue-large,200,Blue screen print
+https://studio.example/closed,404,Studio rental
+https://studio.example/path,200,Meet the team
+https://studio.example/past,200,Winter exhibition
+https://studio.example/classes/course-22,200,Intro to ceramics
+https://studio.example/archive/catalog.pdf,200,Collection catalogue
