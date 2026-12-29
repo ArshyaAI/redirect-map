@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ArshyaAI/altpfad",
+  "title": "Altpfad",
+  "description": "Compare public sites before a migration and preview up to ten redirects. Full plan: CHF 79.",
+  "version": "1.0.0",
+  "remotes": [
+    {"type": "streamable-http", "url": "https://altpfad-production.up.railway.app/mcp"}
+  ]
+}
